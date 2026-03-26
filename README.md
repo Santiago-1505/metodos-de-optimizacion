@@ -13,3 +13,8 @@ Entre los métodos incluidos se encuentran:
 - Búsqueda aleatoria
 
 Cada uno de estos métodos tiene sus propias ventajas y condiciones de uso, pero en general todos buscan resolver problemas donde no es posible obtener una solución exacta de forma directa.
+
+# Cómo ejecutar
+
+Se ejecuta el archivo principal del proyecto:
+- main.py

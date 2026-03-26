@@ -4,6 +4,7 @@ from falsa_posicion import falsa_posicion
 from interpolacion_cuadratica import interpolacion_cuadratica
 from newton import newton
 from razon_dorada import seccion_dorada
+from matplotlib.figure import Figure
 import tkinter as tk
 from tkinter import ttk, messagebox
 import numpy as np

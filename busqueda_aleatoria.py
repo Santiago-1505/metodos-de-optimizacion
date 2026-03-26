@@ -19,4 +19,3 @@ def aleatorio(lim_x, lim_y, iterations, f):
             maxy = current_y
     df = pd.DataFrame(rows, columns=["Max x", "Max y", "Max f(x,y)", "r", "current x", "current y", "current f(x,y)"])
     return df
-
